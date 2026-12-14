@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Infografía interactiva sobre 15 conceptos fundamentales del mundo laboral en México.">
+<title>Trazo Laboral · CECyTEM</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+ <nav class="nav">
+  <a class="brand" href="#inicio" style="text-decoration:none">TRAZO <span>LABORAL.</span></a>
+  <div class="nav-search search"><input id="searchInput" type="search" placeholder="Buscar un concepto..." aria-label="Buscar un concepto"></div>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+  <div class="navlinks" id="navlinks"><a href="#conceptos">Los conceptos</a><a href="#importancia">¿Por qué conocerlos?</a><a href="#fuentes">Fuentes</a></div>
+ </nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+ <div>
+  <div class="eyebrow">Guía visual · México</div>
+  <h1>Entender el trabajo.<br><em>Conocer tus derechos.</em></h1>
+  <p>Quince conceptos esenciales para comprender cómo funciona el mundo laboral: desde la contratación y el salario, hasta las prestaciones y la organización de las personas trabajadoras.</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="#conceptos">Explorar conceptos <span>↗</span></a><a class="btn btn-secondary" href="#fuentes">Consultar fuentes</a></div>
+ </div>
+ <div class="hero-art" aria-label="Composición gráfica sobre el mundo laboral">
+  <div class="art-card"><div class="art-top"><span>Manual esencial</span><span>01 — 15</span></div><h2>El mundo<br>del trabajo</h2><div class="art-line"></div><div class="art-line"></div><div class="art-line" style="width:48%"></div><p style="font-size:11px;color:#8b7663;margin-top:22px">Información para conocer, comprender y participar.</p></div>
+  <div class="art-stamp">DERECHOS<br>Y DEBERES</div>
+ </div>
+</section>
+<div class="stats">
+ <div class="stat"><strong>15</strong><span>conceptos fundamentales</span></div>
+ <div class="stat"><strong>04</strong><span>áreas temáticas</span></div>
+ <div class="stat"><strong>01</strong><span>objetivo: informarte</span></div>
+</div>
+<section class="section" id="conceptos">
+ <div class="section-head"><div><div class="eyebrow">Glosario interactivo</div><h2>15 conceptos, una guía.</h2></div><p>Selecciona una tarjeta para ampliar su definición. Utiliza los filtros o el buscador para encontrar un tema específico.</p></div>
+ <div class="toolbar">
+  <div class="filters" id="filters">
+   <button class="filter active" data-filter="todos">Todos</button>
+   <button class="filter" data-filter="relacion">Contratación</button>
+   <button class="filter" data-filter="condiciones">Condiciones</button>
+   <button class="filter" data-filter="derechos">Prestaciones</button>
+   <button class="filter" data-filter="proteccion">Protección</button>
+  </div>
+ </div>
+ <div class="grid" id="conceptGrid">
+  <article class="concept" data-category="relacion" data-name="trabajador"><div class="card-top"><span class="num">CONCEPTO 01</span><span class="icon">👷</span></div><h3>Trabajador</h3><p>Persona física que presta a otra un trabajo personal subordinado a cambio de un salario.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="relacion" data-name="patron patrón"><div class="card-top"><span class="num">CONCEPTO 02</span><span class="icon">🏢</span></div><h3>Patrón</h3><p>Persona física o moral que utiliza los servicios de uno o varios trabajadores.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="relacion" data-name="contrato individual de trabajo"><div class="card-top"><span class="num">CONCEPTO 03</span><span class="icon">📄</span></div><h3>Contrato individual de trabajo</h3><p>Acuerdo que establece la prestación de un trabajo personal subordinado mediante el pago de un salario.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="relacion" data-name="relacion laboral relación laboral"><div class="card-top"><span class="num">CONCEPTO 04</span><span class="icon">🤝</span></div><h3>Relación laboral</h3><p>Vínculo jurídico que existe entre quien presta el trabajo y quien lo recibe.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="condiciones" data-name="jornada laboral"><div class="card-top"><span class="num">CONCEPTO 05</span><span class="icon">🕒</span></div><h3>Jornada laboral</h3><p>Tiempo durante el cual la persona trabajadora está a disposición del patrón para trabajar.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="condiciones" data-name="salario"><div class="card-top"><span class="num">CONCEPTO 06</span><span class="icon">💵</span></div><h3>Salario</h3><p>Retribución que debe pagar el patrón por el trabajo realizado.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="condiciones" data-name="salario minimo mínimo"><div class="card-top"><span class="num">CONCEPTO 07</span><span class="icon">⚖️</span></div><h3>Salario mínimo</h3><p>La cantidad menor que debe recibir en efectivo una persona por los servicios prestados en una jornada de trabajo.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="condiciones" data-name="dia de descanso día descanso"><div class="card-top"><span class="num">CONCEPTO 08</span><span class="icon">🌿</span></div><h3>Día de descanso</h3><p>Periodo de reposo semanal. Como regla general, corresponde al menos un día por cada seis de trabajo.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="condiciones" data-name="vacaciones"><div class="card-top"><span class="num">CONCEPTO 09</span><span class="icon">☀️</span></div><h3>Vacaciones</h3><p>Días de descanso pagado a los que se tiene derecho después de cumplir un año de servicios.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="derechos" data-name="prima vacacional"><div class="card-top"><span class="num">CONCEPTO 10</span><span class="icon">🌼</span></div><h3>Prima vacacional</h3><p>Pago adicional mínimo del 25 % sobre los salarios correspondientes al periodo vacacional.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="derechos" data-name="aguinaldo"><div class="card-top"><span class="num">CONCEPTO 11</span><span class="icon">🎁</span></div><h3>Aguinaldo</h3><p>Prestación anual equivalente, como mínimo, a 15 días de salario; debe pagarse antes del 20 de diciembre.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="derechos" data-name="horas extras extra"><div class="card-top"><span class="num">CONCEPTO 12</span><span class="icon">⏱️</span></div><h3>Horas extras</h3><p>Tiempo extraordinario que excede la jornada ordinaria y se remunera conforme a la ley.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="proteccion" data-name="seguridad social"><div class="card-top"><span class="num">CONCEPTO 13</span><span class="icon">🛡️</span></div><h3>Seguridad social</h3><p>Sistema de protección que incluye servicios médicos y prestaciones, de acuerdo con el régimen aplicable.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="proteccion" data-name="capacitacion capacitación laboral"><div class="card-top"><span class="num">CONCEPTO 14</span><span class="icon">📚</span></div><h3>Capacitación laboral</h3><p>Proceso para adquirir conocimientos y habilidades que permiten mejorar el desempeño en el trabajo.</p><span class="more">Ver definición completa ↗</span></article>
+  <article class="concept" data-category="proteccion" data-name="sindicato"><div class="card-top"><span class="num">CONCEPTO 15</span><span class="icon">👥</span></div><h3>Sindicato</h3><p>Asociación de trabajadores o patrones constituida para estudiar, mejorar y defender sus intereses.</p><span class="more">Ver definición completa ↗</span></article>
+  <div class="empty" id="emptyState">No se encontraron conceptos. Prueba con otra palabra o categoría.</div>
+ </div>
+ <div class="note"><strong>Nota:</strong> Las definiciones son resúmenes educativos. La aplicación de cada derecho depende de las condiciones del empleo y de la legislación vigente.</div>
+</section>
+<section class="section" id="importancia" style="padding-top:15px">
+ <div class="callout"><div><div class="eyebrow">Información que protege</div><h2>Conocer el trabajo también es conocer tus derechos.</h2><p>Comprender los conceptos laborales ayuda a identificar las condiciones de una relación de trabajo, reconocer prestaciones y saber dónde consultar información confiable.</p></div><div class="callout-mark">15×</div></div>
+</section>
+<section class="sources" id="fuentes"><div class="sources-inner">
+ <div class="eyebrow">Para profundizar</div><h2>Fuentes de consulta</h2>
+ <div class="source-list">
+  <div class="source"><strong>1. Ley Federal del Trabajo.</strong><br>Cámara de Diputados del H. Congreso de la Unión.<br><a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf" target="_blank" rel="noopener">Consultar texto vigente ↗</a></div>
+  <div class="source"><strong>2. PROFEDET.</strong><br>Procuraduría Federal de la Defensa del Trabajo. Orientación y defensa de derechos laborales.<br><a href="https://www.gob.mx/profedet" target="_blank" rel="noopener">Consultar sitio oficial ↗</a></div>
+  <div class="source"><strong>3. Gobierno de México.</strong><br>Información y orientación sobre derechos y obligaciones laborales.<br><a href="https://www.gob.mx/" target="_blank" rel="noopener">Consultar portal oficial ↗</a></div>
+  <div class="source"><strong>4. CONASAMI.</strong><br>Comisión Nacional de los Salarios Mínimos. Información sobre salarios mínimos.<br><a href="https://www.gob.mx/conasami" target="_blank" rel="noopener">Consultar sitio oficial ↗</a></div>
+ </div>
+</div></section>
+</main>
+<footer><strong>TRAZO LABORAL.</strong><span>Infografía electrónica · CECyTEM</span><span>Centro de Estudios Científicos y Tecnológicos del Estado de México · Material educativo.</span></footer>
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal"><button class="modal-close" id="closeModal" aria-label="Cerrar">×</button><span class="num" id="modalNum"></span><h2 id="modalTitle"></h2><p id="modalText"></p><div class="modal-tip" id="modalTip"></div></div>
+</div>
+<script src="js/app.js" defer></script>
+</body>
+</html>
